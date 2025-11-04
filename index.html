@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ 
+    
+   
+        <div class="card">
+               <div class="h1">
+        <h1>weather app</h1>
+    </div>
+            <div class="lable">
+        <label for="cityName"></label>
+        <input type="text" id="cityName">
+        <button onclick="handleSubmit()"><img src="./image/images.png"></button>
+       </div>
+     
+        <h1 id="result"></h1>
+ 
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script>
+
+    alert("welcome to weather app")
+        const inputValue = document.querySelector("#cityName");
+        const myResult = document.querySelector("#result");
+        const API_KEY = '7bf191a03d9faee3205364589edb1e69';
+
+        const handleSubmit = () => {
+            console.log("city name =", inputValue.value);
+
+            axios.get(`https://api.openweathermap.org/data/2.5/weather?q=${inputValue.value}&appid=${API_KEY}&units=metric`)
+                .then(function (response) {
+                 console.log(response.data.main.temp );
+                     myResult.innerText = ` ${response.data.main.temp}°C`
+                 
+               
+                 
+                })
+                .catch(function (error) {
+                    console.log(error);
+                    myResult.innerText = error.response?.data?.message || "Something went wrong!";
+                });
+        };
+    </script>
+</body>
+</html>
+
+
+
+
+   

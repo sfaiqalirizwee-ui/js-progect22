@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background:linear-gradient(135deg , #1fadca , #03143f) ;
+}
+.card{
+    width: 90%;
+    max-width: 370px;
+    background:linear-gradient(135deg , #00feba , #5b548a) ;
+    color: #fff;
+    margin: 100px auto 0;
+    border-radius: 20px;
+    padding: 40px 35px  ;
+    text-align: center;
+    height: 300px;
+    align-items: center;
+   
+}
+.lable{
+    width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.lable input{
+    border: 0;
+    outline: 0;
+    background: #ebfffc;
+    color: #555;
+    padding: 10px 25px;
+    border-radius: 30px;
+    flex: 1;
+    margin-right: 16px;
+    font-size: 18px;
+    height: 60px;
+}
+.lable button{
+     border: 0;
+    outline: 0;
+    background: #ebfffc;
+    border-radius: 50px;
+    height: 60px;
+    width: 60px;
+    cursor: pointer;
+}
+#result{
+  
+    margin: 100px auto 0;
+    border-radius: 20px;
+    padding: 40px 35px  ;
+    text-align: center;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    height: 200px;
+    width: 150px;
+    font-size: 40px;
+    margin-bottom: 20px;
+
+
+}
+.lable img{
+    height: 10px;
+    border: 0;
+    outline: 0;
+    background: #ebfffc;
+    width: 50px;
+    border-radius: 100%;
+}
+h1{
+    text-align: center;
+    color: #ebfffc;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+}
